@@ -2,10 +2,10 @@
 Voor de tests gebruik ik de volgende website: https://www.flytap.com/
 
 # Lighthouse test
-Voor mobiel zien de resultaten er zo uit:
+Voor mobiel zien de resultaten er zo uit:  
 ![image](https://github.com/user-attachments/assets/f85b5406-0495-4d98-8154-4b7d2be2e6ce)
 
-**Diagnostics**
+**Diagnostics**  
 ![image](https://github.com/user-attachments/assets/0e39332d-da59-491f-a353-f0c49f346bdc)
 
 * Verkort de JavaScript-uitvoeringstijd 12,9 s
@@ -21,7 +21,7 @@ Voor mobiel zien de resultaten er zo uit:
 * Voorkomen dat verouderde JavaScript wordt geleverd aan moderne browsers Potentiële besparing van 20 KiB
 * Pagina heeft herstel van Back-Forward Cache voorkomen 6 oorzaken van fout
 
-**Passed Audits**
+**Passed Audits**  
 ![image](https://github.com/user-attachments/assets/43ca042d-dd55-44c6-b46a-25e52e96ff77)
 
 
@@ -36,7 +36,7 @@ Voor mobiel zien de resultaten er zo uit:
 * Afbeelding voor Grootste weergave met content (LCP) vooraf laden
 * Alle tekst blijft zichtbaar tijdens het laden van weblettertypen
 
-Voor desktop zien de resultaten er zo uit: 
+Voor desktop zien de resultaten er zo uit:  
 ![image](https://github.com/user-attachments/assets/04486400-b496-42d6-8587-bd7337bef41f)
 
 Diagnostische gegevens
@@ -55,10 +55,12 @@ Diagnostische gegevens
 ***
 
 
-# PageSpeed Insights
+# PageSpeed Insights  
 ![image](https://github.com/user-attachments/assets/6817a9c3-13b7-4674-907f-4c924fff8b11)
 
 https://pagespeed.web.dev/analysis/https-www-flytap-com-en-nl/ww7h6kwom7?form_factor=mobile
+
+![image](https://github.com/user-attachments/assets/98c71f2b-8f32-4991-954c-1eb8fac639cf)
 
 - Controleer of er (grote) verschillen zitten tussen je eerdere Mobile en Desktop tests en deze, en documenteer de bevindingen in je Wiki.
 
